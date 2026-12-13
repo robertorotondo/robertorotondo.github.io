@@ -20,7 +20,7 @@ function scrollToTop() {
   <footer class="site-footer">
     <div class="container">
       <div class="row site-footer__main">
-        <div class="col-sm-5">
+        <div class="col-sm-6 col-md-4">
           <NuxtLink to="/" class="site-footer__logo" aria-label="Início">
             <img src="/img/logo-footer.png" alt="Roberto Rotondo">
           </NuxtLink>
@@ -29,7 +29,7 @@ function scrollToTop() {
           </p>
         </div>
 
-        <div class="col-sm-3">
+        <div class="col-sm-6 col-md-2">
           <h6 class="site-footer__title">
             Explore
           </h6>
@@ -40,7 +40,7 @@ function scrollToTop() {
           </ul>
         </div>
 
-        <div class="col-sm-4">
+        <div class="col-sm-6 col-md-3">
           <h6 class="site-footer__title">
             Contato
           </h6>
@@ -54,9 +54,12 @@ function scrollToTop() {
               <a href="https://wa.me/5551981030354?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20que%20cri%C3%A1ssemos%20o%20meu%20projeto%20juntos." target="_blank" rel="noopener">(51) 98103-0354</a>
             </li>
           </ul>
-          <p class="site-footer__social-label">
+        </div>
+
+        <div class="col-sm-6 col-md-3">
+          <h6 class="site-footer__title">
             Redes sociais
-          </p>
+          </h6>
           <SocialIcons />
         </div>
       </div>
@@ -76,7 +79,7 @@ function scrollToTop() {
 <style scoped>
 .site-footer {
   position: relative;
-  padding: 90px 0 30px;
+  padding: 120px 0 40px;
   color: #9a9a9a;
   background: #000;
   font-size: 16px;
@@ -93,6 +96,9 @@ function scrollToTop() {
   color: #fff;
 }
 
+.site-footer__main {
+  margin-bottom: 30px;
+}
 .site-footer__main > div {
   margin-bottom: 50px;
 }
@@ -163,16 +169,8 @@ function scrollToTop() {
   font-size: 20px;
 }
 
-.site-footer__social-label {
-  margin: 28px 0 0;
-  font-size: 12px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: #777;
-}
-
 .site-footer :deep(.oi_soc_icons) {
-  margin: 12px 0 0;
+  margin: 0;
 }
 .site-footer :deep(.oi_soc_icons a) {
   display: inline-flex;
@@ -214,20 +212,21 @@ function scrollToTop() {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding-top: 25px;
+  padding-top: 30px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   font-size: 15px;
 }
 
 .site-footer__top {
   flex-shrink: 0;
+  font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
 
 @media (max-width: 767px) {
   .site-footer {
-    padding-top: 60px;
+    padding-top: 80px;
     text-align: left;
   }
   .site-footer__bottom {

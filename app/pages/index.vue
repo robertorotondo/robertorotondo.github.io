@@ -27,25 +27,31 @@ useHead({
 
       <div class="row row-fluid">
         <div class="col-sm-12">
-          <div id="contato" class="bg_fff p120p40 text-center contact-section">
-            <h1 class="oi_legend contact-title">
-              <strong>Bora criar algo juntos?</strong>
-            </h1>
-            <p class="contact-lead">
-              Websites, sistemas e apps sob medida para fazer o seu negócio crescer.
-            </p>
-            <div class="contact-cards">
-              <a class="contact-card" href="mailto:roberto.srotondo@gmail.com">
-                <span class="contact-card__icon"><i class="fa fa-envelope-o" aria-hidden="true" /></span>
-                <span class="contact-card__label">E-mail</span>
-                <span class="contact-card__value">roberto.srotondo@gmail.com</span>
-              </a>
-              <a class="contact-card" href="https://wa.me/5551981030354?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20que%20cri%C3%A1ssemos%20o%20meu%20projeto%20juntos." target="_blank" rel="noopener">
-                <span class="contact-card__icon"><i class="fa fa-whatsapp" aria-hidden="true" /></span>
-                <span class="contact-card__label">WhatsApp</span>
-                <span class="contact-card__value">(51) 98103.0354</span>
-              </a>
+          <div id="contato" class="bg_fff p120p40 contact-section">
+            <div class="contact-text">
+              <h1 class="oi_legend contact-title">
+                <strong>Bora criar algo juntos?</strong>
+              </h1>
+              <p class="contact-lead">
+                Websites, sistemas e apps sob medida para fazer o seu negócio crescer.
+              </p>
             </div>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:roberto.srotondo@gmail.com">
+                  <span class="contact-links__label"><i class="fa fa-envelope-o fa-fw" aria-hidden="true" /> E-mail</span>
+                  <span class="contact-links__value">roberto.srotondo@gmail.com</span>
+                  <span class="contact-links__arrow" aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/5551981030354?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20que%20cri%C3%A1ssemos%20o%20meu%20projeto%20juntos." target="_blank" rel="noopener">
+                  <span class="contact-links__label"><i class="fa fa-whatsapp fa-fw" aria-hidden="true" /> WhatsApp</span>
+                  <span class="contact-links__value">(51) 98103-0354</span>
+                  <span class="contact-links__arrow" aria-hidden="true" />
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
@@ -68,121 +74,104 @@ useHead({
 }
 
 .contact-section {
-  padding-top: 80px !important;
-  padding-bottom: 80px !important;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 75px !important;
 }
 
 .contact-title {
+  margin: 0;
   font-size: 34px;
 }
 
 .contact-lead {
-  max-width: 680px;
-  margin: 16px auto 0;
+  margin: 16px 0 0;
   font-size: 17px;
   line-height: 1.6;
   color: #777;
+  text-wrap: pretty;
 }
 
-.contact-cards {
-  display: flex;
-  justify-content: center;
-  gap: 18px;
-  max-width: 600px;
-  margin: 36px auto 10px;
+.contact-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #e5e5e5;
 }
-
-.contact-card {
+.contact-links li {
+  border-bottom: 1px solid #e5e5e5;
+}
+.contact-links a {
   position: relative;
-  overflow: hidden;
-  flex: 1 1 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  min-height: 115px;
-  padding: 20px 16px;
-  border: 1px solid #f0f0f0;
+  gap: 6px;
+  padding: 24px 44px 24px 0;
   color: #000;
   text-decoration: none;
-  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+  transition: padding-left 0.3s ease;
 }
-.contact-card:hover,
-.contact-card:focus {
-  background: #000;
-  border-color: #000;
-  color: #fff;
+.contact-links a:hover,
+.contact-links a:focus {
+  padding-left: 10px;
+  color: #000;
   text-decoration: none;
-  transform: translateY(-3px);
 }
 
-.contact-card__icon {
-  position: absolute;
-  left: -12px;
-  top: 50%;
-  z-index: 0;
-  transform: translateY(-50%);
-  font-size: 90px;
-  line-height: 1;
-  color: #f4f4f4;
-  pointer-events: none;
-  transition: color 0.25s ease, transform 0.4s ease;
-}
-.contact-card:hover .contact-card__icon,
-.contact-card:focus .contact-card__icon {
-  color: rgba(255, 255, 255, 0.12);
-  transform: translateY(-50%) translateX(6px);
-}
-
-.contact-card__label,
-.contact-card__value {
-  position: relative;
-  z-index: 1;
-}
-
-.contact-card__label {
-  font-size: 14px;
+.contact-links__label {
+  font-size: 13px;
   letter-spacing: 3px;
   text-transform: uppercase;
   color: #999;
 }
+.contact-links__label .fa {
+  margin-right: 4px;
+  font-size: 15px;
+}
 
-.contact-card__value {
-  font-size: 17px;
+.contact-links__value {
+  font-size: 20px;
   font-weight: 700;
   word-break: break-word;
 }
 
+.contact-links__arrow {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid #bbb;
+  border-right: 1px solid #bbb;
+  transform: translateY(-50%) rotate(45deg);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.contact-links a:hover .contact-links__arrow,
+.contact-links a:focus .contact-links__arrow {
+  border-color: #000;
+  transform: translate(4px, -50%) rotate(45deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .contact-card,
-  .contact-card__icon {
+  .contact-links a,
+  .contact-links__arrow {
     transition: none;
-  }
-  .contact-card:hover,
-  .contact-card:focus {
-    transform: none;
-  }
-  .contact-card:hover .contact-card__icon,
-  .contact-card:focus .contact-card__icon {
-    transform: translateY(-50%);
   }
 }
 
 @media (max-width: 991px) {
-  .contact-cards {
-    flex-direction: column;
-    max-width: 420px;
-  }
-  .contact-card {
-    min-height: 120px;
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 80px 40px !important;
   }
 }
 
 @media (max-width: 767px) {
   .contact-section {
-    padding-left: 15px !important;
-    padding-right: 15px !important;
+    padding: 60px 15px !important;
   }
   .contact-title {
     font-size: min(28px, calc((100vw - 60px) / 12.5));
@@ -191,18 +180,8 @@ useHead({
   .contact-lead {
     font-size: 15px;
   }
-  .contact-cards {
-    margin-top: 28px;
-  }
-  .contact-card {
-    min-height: 105px;
-    padding: 18px 16px;
-  }
-  .contact-card__icon {
-    font-size: 70px;
-  }
-  .contact-card__value {
-    font-size: 16px;
+  .contact-links__value {
+    font-size: 17px;
   }
 }
 </style>
