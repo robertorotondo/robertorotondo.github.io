@@ -186,7 +186,7 @@ onBeforeUnmount(() => cleanup?.())
           &lt;Olá/&gt;, <br>meu nome é <br> <strong>Roberto Rotondo</strong>!
         </h1>
         <h4 class="oi_sub_legend">
-          Transformando ideias em soluções digitais.
+          Te ajudo a transformar ideias em soluções digitais.
         </h4>
       </div>
       <div v-else class="oi_legend_holder oi_page_legend" :style="legendStyle" />
