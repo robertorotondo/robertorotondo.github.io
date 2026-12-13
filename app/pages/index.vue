@@ -39,15 +39,15 @@ useHead({
             <ul class="contact-links">
               <li>
                 <a href="mailto:roberto.srotondo@gmail.com">
-                  <span class="contact-links__label"><i class="fa fa-envelope-o fa-fw" aria-hidden="true" /> E-mail</span>
+                  <span class="contact-links__label">E-mail</span>
                   <span class="contact-links__value">roberto.srotondo@gmail.com</span>
                   <span class="contact-links__arrow" aria-hidden="true" />
                 </a>
               </li>
               <li>
                 <a href="https://wa.me/5551981030354?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20que%20cri%C3%A1ssemos%20o%20meu%20projeto%20juntos." target="_blank" rel="noopener">
-                  <span class="contact-links__label"><i class="fa fa-whatsapp fa-fw" aria-hidden="true" /> WhatsApp</span>
-                  <span class="contact-links__value">(51) 98103-0354</span>
+                  <span class="contact-links__label">WhatsApp</span>
+                  <span class="contact-links__value">+55 51 98103.0354</span>
                   <span class="contact-links__arrow" aria-hidden="true" />
                 </a>
               </li>
@@ -125,10 +125,6 @@ useHead({
   letter-spacing: 3px;
   text-transform: uppercase;
   color: #999;
-}
-.contact-links__label .fa {
-  margin-right: 4px;
-  font-size: 15px;
 }
 
 .contact-links__value {

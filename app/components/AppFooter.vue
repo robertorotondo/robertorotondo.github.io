@@ -24,9 +24,6 @@ function scrollToTop() {
           <NuxtLink to="/" class="site-footer__logo" aria-label="Início">
             <img src="/img/logo-footer.png" alt="Roberto Rotondo">
           </NuxtLink>
-          <p class="site-footer__tagline">
-            Transformando ideias em soluções digitais.
-          </p>
         </div>
 
         <div class="col-sm-6 col-md-2">
@@ -51,7 +48,7 @@ function scrollToTop() {
             </li>
             <li>
               <i class="fa fa-whatsapp fa-fw" aria-hidden="true" />
-              <a href="https://wa.me/5551981030354?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20que%20cri%C3%A1ssemos%20o%20meu%20projeto%20juntos." target="_blank" rel="noopener">(51) 98103-0354</a>
+              <a href="https://wa.me/5551981030354?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20que%20cri%C3%A1ssemos%20o%20meu%20projeto%20juntos." target="_blank" rel="noopener">+55 51 98103.0354</a>
             </li>
           </ul>
         </div>
@@ -103,18 +100,30 @@ function scrollToTop() {
   margin-bottom: 50px;
 }
 
+@media (min-width: 992px) {
+  .site-footer__main {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .site-footer__main::before,
+  .site-footer__main::after {
+    display: none;
+  }
+  .site-footer__main > div {
+    float: none;
+    width: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
 .site-footer__logo img {
   height: 46px;
   width: auto;
   filter: invert(1);
   opacity: 0.95;
-}
-
-.site-footer__tagline {
-  margin: 22px 0 0;
-  color: #d9d9d9;
-  font-size: 16px;
-  line-height: 1.5;
 }
 
 
