@@ -1,0 +1,41 @@
+import { projects } from './app/data/projects'
+
+export default defineNuxtConfig({
+  compatibilityDate: '2026-12-01',
+  devtools: { enabled: true },
+
+  app: {
+    head: {
+      htmlAttrs: { lang: 'pt-br' },
+      bodyAttrs: { id: 'top' },
+      title: 'Roberto Rotondo | Desenvolvedor de Software - Websites, Sistemas Web e Apps',
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { 'http-equiv': 'X-UA-Compatible', content: 'IE=edge' },
+        { property: 'fb:app_id', content: '427952064243489' },
+        { property: 'og:locale', content: 'pt_BR' },
+        { property: 'og:url', content: 'https://robertorotondo.github.io/' },
+        { property: 'og:title', content: 'Roberto Rotondo' },
+        { property: 'og:site_name', content: 'Roberto Rotondo' },
+        { property: 'og:description', content: 'Desenvolvedor de Software | Websites, Sistemas Web e Apps' },
+        { property: 'og:image', content: 'https://robertorotondo.github.io/img/r.rotondo.jpg' },
+        { property: 'og:type', content: 'website' },
+      ],
+      link: [
+        { rel: 'stylesheet', href: '/css/font-awesome/css/font-awesome.min.css' },
+        { rel: 'stylesheet', href: '/bootstrap/bootstrap.min.css' },
+        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css?family=Inconsolata:400,700|Roboto:100' },
+        { rel: 'stylesheet', href: '/css/main_style.css' },
+        { rel: 'shortcut icon', href: '/img/favicon.ico' },
+      ],
+    },
+  },
+
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+      routes: ['/', ...projects.map(p => `/${p.slug}`)],
+    },
+  },
+})

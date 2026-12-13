@@ -1,0 +1,147 @@
+export interface Project {
+  slug: string
+  cardTitle: string
+  title: string
+  pageTitle: string
+  category: string
+  thumb: string
+  cover: string
+  coverPosition?: string
+  image: string
+  site?: { url: string, label: string }
+  description?: string
+}
+
+const img = (file: string) => `/img/projetos/${file}`
+
+export const projects: Project[] = [
+  {
+    slug: 'st-forte-elevadores',
+    cardTitle: 'S.T. Forte Elevadores',
+    title: 'S.T. Forte Elevadores',
+    pageTitle: 'S.T. Forte Elevadores',
+    category: 'Desenvolvimento Web',
+    thumb: img('st-forte-01.webp'),
+    cover: img('st-forte-02.webp'),
+    coverPosition: 'center 70%',
+    image: img('st-forte-03.webp'),
+  },
+  {
+    slug: 'whitemaxx-white-cleaner',
+    cardTitle: 'WhiteMaxx | White Cleaner',
+    title: 'WhiteMaxx | White Cleaner',
+    pageTitle: 'WhiteMaxx | White Cleaner',
+    category: 'Desenvolvimento Web',
+    thumb: img('whitemaxx-01.webp'),
+    cover: img('whitemaxx-02.webp'),
+    coverPosition: 'center 70%',
+    image: img('whitemaxx-03.webp'),
+    site: { url: 'https://wmaxx.com.br/', label: 'www.wmaxx.com.br' },
+  },
+  {
+    slug: 'escola-baby-kids',
+    cardTitle: 'Escola Baby&Kids',
+    title: 'Escola Baby&Kids',
+    pageTitle: 'Escola Baby&Kids',
+    category: 'Desenvolvimento Web',
+    thumb: img('escola-baby-kids-01.webp'),
+    cover: img('escola-baby-kids-02.webp'),
+    coverPosition: 'center 70%',
+    image: img('escola-baby-kids-03.webp'),
+    site: { url: 'https://escolababyekids.com.br/', label: 'www.escolababyekids.com.br' },
+  },
+  {
+    slug: 'go-ahead-school',
+    cardTitle: 'Go Ahead School',
+    title: 'Go Ahead School',
+    pageTitle: 'Go Ahead School',
+    category: 'Desenvolvimento Web',
+    thumb: img('go-ahead-school-01.webp'),
+    cover: img('go-ahead-school-02.webp'),
+    coverPosition: 'center 70%',
+    image: img('go-ahead-school-03.webp'),
+    site: { url: 'https://goaheadschool.com.br/', label: 'www.goaheadschool.com.br' },
+  },
+  {
+    slug: 'romulo-deu-cria',
+    cardTitle: 'Rômulo Deu Cria',
+    title: 'Rômulo Deu Cria',
+    pageTitle: 'Rômulo Deu Cria',
+    category: 'Desenvolvimento Web',
+    thumb: img('romulo-deu-cria-01.webp'),
+    cover: img('romulo-deu-cria-02.webp'),
+    coverPosition: 'center 70%',
+    image: img('romulo-deu-cria-03.webp'),
+    site: { url: 'https://romulodeucria.com.br/', label: 'www.romulodeucria.com.br' },
+  },
+  {
+    slug: 'link-grades',
+    cardTitle: 'Link Grades',
+    title: 'Link Grades',
+    pageTitle: 'Link Grades',
+    category: 'Desenvolvimento Web',
+    thumb: img('link-grades-01.jpg'),
+    cover: img('link-grades-02.jpg'),
+    image: img('link-grades-03.jpg'),
+    site: { url: 'https://linkgrades.com.br/', label: 'www.linkgrades.com.br' },
+  },
+  {
+    slug: 'criadeck',
+    cardTitle: 'Criadeck',
+    title: 'Criadeck',
+    pageTitle: 'Criadeck',
+    category: 'Desenvolvimento Web',
+    thumb: img('criadeck-01.webp'),
+    cover: img('criadeck-02.webp'),
+    image: img('criadeck-03.webp'),
+    site: { url: 'https://criadeck.com.br/', label: 'www.criadeck.com.br' },
+  },
+  {
+    slug: 'maos-de-luz-terapias',
+    cardTitle: 'Mãos de Luz Terapias',
+    title: 'Mãos de Luz Terapias',
+    pageTitle: 'Mãos de Luz Terapias',
+    category: 'Desenvolvimento Web',
+    thumb: img('maos-de-luz-terapias-01.webp'),
+    cover: img('maos-de-luz-terapias-02.webp'),
+    coverPosition: 'center 70%',
+    image: img('maos-de-luz-terapias-03.webp'),
+  },
+]
+
+export const findProject = (slug: string) => projects.find(p => p.slug === slug)
+
+export interface GridBlock {
+  container: boolean
+  id?: string
+  items: GridItem[]
+}
+
+export type GridItem =
+  | { slug: string, col: number, sep?: 'fff' | '000' }
+  | { placeholder: string, col: number }
+
+export const portfolioGrid: GridBlock[] = [
+  {
+    container: true,
+    id: 'projetos',
+    items: [
+      { slug: 'criadeck', col: 6 },
+      { slug: 'link-grades', col: 6 },
+      { slug: 'escola-baby-kids', col: 6 },
+      { slug: 'maos-de-luz-terapias', col: 6 },
+    ],
+  },
+  {
+    container: true,
+    items: [{ slug: 'go-ahead-school', col: 12 }],
+  },
+  {
+    container: false,
+    items: [
+      { slug: 'romulo-deu-cria', col: 4 },
+      { slug: 'whitemaxx-white-cleaner', col: 4 },
+      { slug: 'st-forte-elevadores', col: 4 },
+    ],
+  },
+]
