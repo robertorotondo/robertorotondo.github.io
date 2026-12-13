@@ -19,7 +19,9 @@ export default defineNuxtConfig({
         { property: 'og:title', content: 'Roberto Rotondo' },
         { property: 'og:site_name', content: 'Roberto Rotondo' },
         { property: 'og:description', content: 'Desenvolvedor de Software | Websites, Sistemas Web e Apps' },
-        { property: 'og:image', content: 'https://robertorotondo.github.io/img/r.rotondo.jpg' },
+        { property: 'og:image', content: 'https://robertorotondo.github.io/img/og-image.jpg' },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
         { property: 'og:type', content: 'website' },
       ],
       link: [
