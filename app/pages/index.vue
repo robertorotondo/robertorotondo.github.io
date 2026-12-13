@@ -175,7 +175,34 @@ useHead({
     max-width: 420px;
   }
   .contact-card {
-    min-height: 170px;
+    min-height: 120px;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-section {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+  .contact-title {
+    font-size: min(28px, calc((100vw - 60px) / 12.5));
+    line-height: 1.3;
+  }
+  .contact-lead {
+    font-size: 15px;
+  }
+  .contact-cards {
+    margin-top: 28px;
+  }
+  .contact-card {
+    min-height: 105px;
+    padding: 18px 16px;
+  }
+  .contact-card__icon {
+    font-size: 70px;
+  }
+  .contact-card__value {
+    font-size: 16px;
   }
 }
 </style>

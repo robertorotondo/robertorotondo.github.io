@@ -27,9 +27,6 @@ function scrollToTop() {
           <p class="site-footer__tagline">
             Transformando ideias em soluções digitais.
           </p>
-          <p class="site-footer__services">
-            WEBSITES | SISTEMAS WEB | APPS
-          </p>
         </div>
 
         <div class="col-sm-3">
@@ -114,12 +111,6 @@ function scrollToTop() {
   line-height: 1.5;
 }
 
-.site-footer__services {
-  margin: 8px 0 0;
-  font-size: 12px;
-  letter-spacing: 3px;
-  color: #777;
-}
 
 .site-footer__title {
   margin: 8px 0 20px;

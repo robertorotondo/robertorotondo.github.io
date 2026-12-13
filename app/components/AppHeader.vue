@@ -199,6 +199,20 @@ onBeforeUnmount(() => cleanup?.())
 </template>
 
 <style scoped>
+@media (max-width: 767px) {
+  .oi_legend_holder .oi_legend {
+    margin: 0;
+    font-size: min(36px, calc((100vw - 70px) / 8.5));
+    line-height: 1.3;
+  }
+  .oi_legend_holder .oi_sub_legend {
+    margin-top: 14px;
+    font-size: min(18px, calc((100vw - 70px) / 22));
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+}
+
 .burger {
   position: relative;
   height: 48px;
