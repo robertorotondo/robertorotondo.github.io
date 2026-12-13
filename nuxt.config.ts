@@ -29,6 +29,10 @@ export default defineNuxtConfig({
         { rel: 'stylesheet', href: '/css/main_style.css' },
         { rel: 'shortcut icon', href: '/img/favicon.ico' },
       ],
+      script: [
+        { src: 'https://www.googletagmanager.com/gtag/js?id=G-GNZSRF847Y', async: true },
+        { innerHTML: "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-GNZSRF847Y');" },
+      ],
     },
   },
 
