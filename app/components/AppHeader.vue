@@ -207,9 +207,9 @@ onBeforeUnmount(() => cleanup?.())
   }
   .oi_legend_holder .oi_sub_legend {
     margin-top: 14px;
-    font-size: min(18px, calc((100vw - 70px) / 22));
+    font-size: 17px;
     line-height: 1.4;
-    white-space: nowrap;
+    text-wrap: balance;
   }
 }
 
