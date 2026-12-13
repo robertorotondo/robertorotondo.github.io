@@ -186,7 +186,7 @@ onBeforeUnmount(() => cleanup?.())
           &lt;Olá/&gt;, <br>meu nome é <br> <strong>Roberto Rotondo</strong>!
         </h1>
         <h4 class="oi_sub_legend">
-          Te ajudo a transformar ideias em soluções digitais.
+          Ajudo a transformar ideias em soluções digitais.
         </h4>
       </div>
       <div v-else class="oi_legend_holder oi_page_legend" :style="legendStyle" />
@@ -199,6 +199,10 @@ onBeforeUnmount(() => cleanup?.())
 </template>
 
 <style scoped>
+.oi_legend_holder .oi_sub_legend {
+  font-size: 19px;
+}
+
 @media (max-width: 767px) {
   .oi_legend_holder .oi_legend {
     margin: 0;
@@ -207,7 +211,7 @@ onBeforeUnmount(() => cleanup?.())
   }
   .oi_legend_holder .oi_sub_legend {
     margin-top: 14px;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.4;
     text-wrap: balance;
   }
