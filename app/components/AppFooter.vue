@@ -130,9 +130,9 @@ function scrollToTop() {
 .site-footer__title {
   margin: 8px 0 20px;
   color: #fff;
-  font-family: Roboto, sans-serif;
-  font-weight: 100;
-  font-size: 17px;
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: 15px;
   letter-spacing: 3px;
   text-transform: uppercase;
 }
@@ -228,6 +228,7 @@ function scrollToTop() {
 
 .site-footer__top {
   flex-shrink: 0;
+  font-family: var(--font-title);
   font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;

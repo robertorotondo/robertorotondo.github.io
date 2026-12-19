@@ -15,11 +15,11 @@ useHead({
           </h1>
           <!-- <h6>Transformando ideias em soluções digitais.</h6> -->
         </div>
-        <div class="col-sm-6 text-justify about-col about-col--left">
+        <div class="col-sm-6 about-col about-col--left">
           <p>Profissional de tecnologia com mais de 10 anos de experiência em projetos e soluções digitais que apoiaram e alavancaram negócios em diferentes segmentos de&nbsp;mercado.</p>
         </div>
-        <div class="col-sm-6 text-justify about-col about-col--right">
-          <p>Atuo no desenvolvimento de websites, portais, sistemas web, e-commerces e aplicativos. Meu objetivo é transformar ideias e necessidades em soluções digitais criativas, eficientes e sob medida, utilizando a tecnologia para simplificar processos, resolver problemas e impulsionar&nbsp;negócios.</p>
+        <div class="col-sm-6 about-col about-col--right">
+          <p>Atuo no desenvolvimento de websites, portais, sistemas web, <span class="nowrap">e-commerces</span> e aplicativos. Meu objetivo é transformar ideias e necessidades em soluções digitais criativas, eficientes e sob medida, utilizando a tecnologia para simplificar processos, resolver problemas e impulsionar&nbsp;negócios.</p>
         </div>
       </div>
 
@@ -62,6 +62,9 @@ useHead({
 <style scoped>
 .about-col p {
   text-wrap: pretty;
+}
+.nowrap {
+  white-space: nowrap;
 }
 
 @media (min-width: 768px) {
@@ -121,6 +124,7 @@ useHead({
 }
 
 .contact-links__label {
+  font-family: var(--font-title);
   font-size: 13px;
   letter-spacing: 3px;
   text-transform: uppercase;
@@ -166,11 +170,14 @@ useHead({
 }
 
 @media (max-width: 767px) {
+  #sobre h1 {
+    font-size: 30px;
+  }
   .contact-section {
     padding: 60px 15px !important;
   }
   .contact-title {
-    font-size: min(28px, calc((100vw - 60px) / 12.5));
+    font-size: min(28px, calc((100vw - 60px) / 13));
     line-height: 1.3;
   }
   .contact-lead {

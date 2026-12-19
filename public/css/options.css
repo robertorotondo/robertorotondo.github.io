@@ -1,5 +1,9 @@
+:root {
+	--font-title:'Space Grotesk', Arial, sans-serif;
+	--font-text:'Inter', Arial, sans-serif;
+}
 body {
-	font-family:Inconsolata;
+	font-family:var(--font-text);
 	font-weight:400;
 	font-size:16px;
 	line-height:24px;
@@ -387,7 +391,7 @@ body.blog .oi_head_bg,body.single .oi_head_bg {
 	background-image:url('http://placehold.it/886x460');
 }
 ul.oi_header_menu>li>a {
-	font-family:Roboto;
+	font-family:var(--font-title);
 	line-height:50px;
 	letter-spacing:4px;
 	font-weight:100;
@@ -422,7 +426,7 @@ ul.oi_header_menu>li>a {
 	height:30px
 }
 .oi_legend {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:42px;
@@ -430,7 +434,7 @@ ul.oi_header_menu>li>a {
 	color:#222;
 }
 .oi_sub_legend {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:20px;
@@ -438,7 +442,7 @@ ul.oi_header_menu>li>a {
 	color:#222;
 }
 h1 {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:700;
 	font-style:;
 	font-size:36px;
@@ -446,7 +450,7 @@ h1 {
 	color:#222;
 }
 h2 {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:30px;
@@ -454,7 +458,7 @@ h2 {
 	color:#222;
 }
 h3 {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:24px;
@@ -462,7 +466,7 @@ h3 {
 	color:#222;
 }
 h4 {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:18px;
@@ -470,7 +474,7 @@ h4 {
 	color:#222;
 }
 h5 {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:16px;
@@ -478,7 +482,7 @@ h5 {
 	color:#222;
 }
 h6 {
-	font-family:Inconsolata;
+	font-family:var(--font-title);
 	font-weight:400;
 	font-style:;
 	font-size:16px;

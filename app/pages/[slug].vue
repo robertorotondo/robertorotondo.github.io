@@ -39,7 +39,7 @@ useHead({
         </div>
       </div>
       <div class="oi_port_nav">
-        <NuxtLink to="/#projetos" class="all-projects">
+        <NuxtLink :to="{ path: '/', state: { section: 'projetos' } }" class="all-projects">
           Ver todos os projetos
         </NuxtLink>
       </div>
@@ -48,8 +48,21 @@ useHead({
 </template>
 
 <style scoped>
+.oi_legend {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+@media (max-width: 767px) {
+  .oi_legend {
+    font-size: 26px;
+  }
+}
+
 .all-projects {
   color: #000;
+  font-family: var(--font-title);
   font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;

@@ -12,7 +12,7 @@ withDefaults(defineProps<{
   <div class="oi_strange_portfolio_item oi_col" :class="`col-md-${col}`">
     <div class="oi_vc_potrfolio">
       <NuxtLink :to="`/${project.slug}`">
-        <img class="img-responsive" :src="project.thumb" :alt="project.cardTitle">
+        <img class="img-responsive thumb" :class="{ 'thumb--wide': col === 12 }" :src="project.thumb" :alt="project.cardTitle">
         <div class="oi_vc_port_mask bg_fff">
           <div class="text-center">
             <h3 class="oi_sub_legend text_000">{{ project.cardTitle }}</h3>
@@ -26,3 +26,13 @@ withDefaults(defineProps<{
     </div>
   </div>
 </template>
+
+<style scoped>
+.thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+.thumb--wide {
+  aspect-ratio: 2 / 1;
+}
+</style>

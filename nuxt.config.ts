@@ -27,7 +27,9 @@ export default defineNuxtConfig({
       link: [
         { rel: 'stylesheet', href: '/css/font-awesome/css/font-awesome.min.css' },
         { rel: 'stylesheet', href: '/bootstrap/bootstrap.min.css' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css?family=Inconsolata:400,700|Roboto:100' },
+        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
+        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap' },
         { rel: 'stylesheet', href: '/css/main_style.css' },
         { rel: 'shortcut icon', href: '/img/favicon.ico' },
       ],

@@ -35,7 +35,7 @@ const HERO_LEGEND_SPEED = 0.3
 const HERO_LEGEND_FADE = 0.55
 
 const coverPos = computed(() => {
-  const [x = '70%', y = '0'] = (project.value?.coverPosition ?? '70% 0').split(' ')
+  const [x = '70%', y = '0%'] = (project.value?.coverPosition ?? '70% 0%').split(' ')
   return { x, y }
 })
 
@@ -183,7 +183,7 @@ onBeforeUnmount(() => cleanup?.())
       <div class="clearfix" />
       <div v-if="isHome" ref="legend" class="oi_legend_holder" :style="legendStyle">
         <h1 class="oi_legend">
-          &lt;Olá/&gt;, <br>meu nome é <br> <strong>Roberto Rotondo</strong>!
+          &lt;olá/&gt;, <br>meu nome é <br> <strong>Roberto Rotondo</strong>
         </h1>
         <h4 class="oi_sub_legend">
           Ajudo a transformar ideias em soluções digitais.
@@ -200,13 +200,14 @@ onBeforeUnmount(() => cleanup?.())
 
 <style scoped>
 .oi_legend_holder .oi_sub_legend {
+  font-family: var(--font-text);
   font-size: 19px;
 }
 
 @media (max-width: 767px) {
   .oi_legend_holder .oi_legend {
     margin: 0;
-    font-size: min(36px, calc((100vw - 70px) / 8.5));
+    font-size: min(36px, calc((100vw - 70px) / 9.5));
     line-height: 1.3;
   }
   .oi_legend_holder .oi_sub_legend {
@@ -341,8 +342,8 @@ onBeforeUnmount(() => cleanup?.())
 .oi_header_menu_fixed > li > a::after {
   content: '';
   position: absolute;
-  left: 12px;
-  right: 12px;
+  left: 20px;
+  right: 20px;
   bottom: 2px;
   height: 1px;
   background: currentColor;
