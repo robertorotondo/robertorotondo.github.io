@@ -38,6 +38,7 @@ useHead({
           <img :src="project.image" class="img-responsive" :alt="project.title">
         </div>
       </div>
+      <ProjectPager :slug="project.slug" />
       <div class="oi_port_nav">
         <NuxtLink :to="{ path: '/', state: { section: 'projetos' } }" class="all-projects">
           Ver todos os projetos

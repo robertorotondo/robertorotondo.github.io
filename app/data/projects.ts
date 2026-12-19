@@ -5,6 +5,7 @@ export interface Project {
   pageTitle: string
   category: string
   thumb: string
+  thumbMobile?: string
   cover: string
   coverPosition?: string
   image: string
@@ -70,6 +71,7 @@ export const projects: Project[] = [
     pageTitle: 'Go Ahead School',
     category: 'Website',
     thumb: img('go-ahead-school-01.webp'),
+    thumbMobile: img('go-ahead-school-01-mobile.webp'),
     cover: img('go-ahead-school-02.webp'),
     coverPosition: 'center 70%',
     image: img('go-ahead-school-03.webp'),
@@ -160,3 +162,16 @@ export const portfolioGrid: GridBlock[] = [
     ],
   },
 ]
+
+/** Projeto anterior e próximo na mesma ordem da grade da home (do último volta ao primeiro). */
+export function findNeighbors(slug: string) {
+  const order = portfolioGrid
+    .flatMap(block => block.items)
+    .flatMap(item => ('slug' in item ? findProject(item.slug) ?? [] : []))
+  const index = order.findIndex(p => p.slug === slug)
+  if (index < 0 || order.length < 2) return undefined
+  return {
+    prev: order[(index - 1 + order.length) % order.length]!,
+    next: order[(index + 1) % order.length]!,
+  }
+}

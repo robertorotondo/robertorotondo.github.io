@@ -29,6 +29,7 @@ const legendStyle = ref<CSSProperties>({})
 const logoStyle = ref<CSSProperties>({})
 
 const PAGE_HEADER_RATIO = 0.65
+const PAGE_HEADER_MOBILE = 400
 const PARALLAX = 0.4
 const HERO_BG_SPEED = 0.5
 const HERO_LEGEND_SPEED = 0.3
@@ -82,7 +83,10 @@ async function setup() {
 
   headBg.value?.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 1000 })
 
-  const headH = desktop && !home ? wh * PAGE_HEADER_RATIO : wh
+  const mobile = window.matchMedia('(max-width: 767px)').matches
+  let headH = wh
+  if (!home && mobile) headH = PAGE_HEADER_MOBILE
+  else if (!home && desktop) headH = wh * PAGE_HEADER_RATIO
   headStyle.value = { height: `${headH}px` }
 
   const heroParallax = home && desktop
